@@ -62,12 +62,12 @@ public class JogoDaForca {
             System.err.println("\nVoce acertou! Ainda restam "+chances+" chances!");
             solicitarLetra();
         }
-        else if (acerto == false)  {
-            System.err.println("\nVoce errou! Ainda restam "+chances+" chances!");
+        if (acerto == false)  {
             if (chances == 0) {
-                System.err.println("\nVoce perdeu :/ ");
+                System.err.println("\nChances esgostas! Voce perdeu :/ ");
                 System.exit(0);
             }
+            System.err.println("\nVoce errou! Ainda restam "+chances+" chances!");
             solicitarLetra();
                 
         }
